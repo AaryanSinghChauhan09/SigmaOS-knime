@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-knime"
+version = "0.1.0"
+category = "notebooks"
+description = "KNIME visual analytics workflow integration for SigmaOS"
