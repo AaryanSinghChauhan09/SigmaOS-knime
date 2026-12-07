@@ -3,3 +3,9 @@ name = "SigmaOS-knime"
 version = "0.1.0"
 category = "notebooks"
 description = "KNIME visual analytics workflow integration for SigmaOS"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-bi-analytics"
+date = "2026-12-07"
+note = "Identical ComponentEntry/ComponentRegistry template stub consolidated into SigmaOS-bi-analytics (working implementation); repo archived (reversible via unarchive)."
