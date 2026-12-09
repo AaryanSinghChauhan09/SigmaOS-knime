@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-knime
 - **Description:** KNIME visual analytics workflow integration for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~316 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~437 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add AI-AGENT-STATUS.md (generated working/connection status + agent rules) (7 minutes ago)
+- **Last commit:** Add knime integration probe (binary/pkg-config/desktop detection) (4 hours ago)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-knime.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
