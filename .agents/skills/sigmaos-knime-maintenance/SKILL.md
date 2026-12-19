@@ -1,6 +1,6 @@
 ---
 name: sigmaos-knime-maintenance
-description: Maintain SigmaOS-knime (system): KNIME visual analytics workflow integration for SigmaOS
+description: "Maintain SigmaOS-knime (system): KNIME visual analytics workflow integration for SigmaOS"
 ---
 
 # SigmaOS-knime Maintenance & Parity Skill
