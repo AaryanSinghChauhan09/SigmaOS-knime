@@ -16,5 +16,5 @@ GPL-3.0-or-later
 
 Related SigmaOS **notebooks** repositories:
 
-- [SigmaOS-google-colab](../SigmaOS-google-colab/README.md) — Colab-compatible cloud notebook runtime bridge for SigmaOS
-- [SigmaOS-jupyter](../SigmaOS-jupyter/README.md) — Jupyter kernel and session management for SigmaOS
+- [SigmaOS-google-colab](https://github.com/AaryanSinghChauhan09/SigmaOS-google-colab) — Colab-compatible cloud notebook runtime bridge for SigmaOS
+- [SigmaOS-jupyter](https://github.com/AaryanSinghChauhan09/SigmaOS-jupyter) — Jupyter kernel and session management for SigmaOS
