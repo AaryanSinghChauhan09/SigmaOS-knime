@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-knime
 - **Description:** KNIME visual analytics workflow integration for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~437 LOC
+- **Implementation:** Rust — 2 source file(s), ~437 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
